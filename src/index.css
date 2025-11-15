@@ -1,0 +1,15 @@
+@import "tailwindcss";
+*{
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+}
+.padding{
+  padding: 20px;
+}
+.flex1{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+
+}
